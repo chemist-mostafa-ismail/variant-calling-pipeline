@@ -1,0 +1,18 @@
+# Create:  mamba env create -f environment.yml   (or: conda env create -f environment.yml)
+# Exact versions of the reported run are written to results/stats/software_versions.tsv
+# and to environment.lock.yml by the Colab notebook.
+name: variant-calling
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.10
+  - fastqc
+  - fastp
+  - bwa
+  - samtools>=1.13
+  - bcftools>=1.13
+  - seqtk
+  - wget
+  - pandas
+  - matplotlib-base
