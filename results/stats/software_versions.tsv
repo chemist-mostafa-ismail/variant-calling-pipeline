@@ -1,0 +1,6 @@
+tool	version
+fastqc	0.13.0
+fastp	1.4.0
+bwa	0.7.19-r1273
+samtools	1.25
+bcftools	1.25

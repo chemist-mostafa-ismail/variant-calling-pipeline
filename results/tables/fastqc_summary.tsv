@@ -1,0 +1,12 @@
+	SRR2584863_R1	SRR2584863_R2	SRR2584863_R1.trim	SRR2584863_R2.trim
+Basic Statistics	PASS	PASS	PASS	PASS
+Per base sequence quality	PASS	FAIL	PASS	PASS
+Per tile sequence quality	PASS	FAIL	PASS	PASS
+Per sequence quality scores	PASS	PASS	PASS	PASS
+Per base sequence content	WARN	FAIL	WARN	FAIL
+Per sequence GC content	WARN	WARN	WARN	WARN
+Per base N content	PASS	PASS	PASS	PASS
+Sequence Length Distribution	PASS	PASS	WARN	WARN
+Sequence Duplication Levels	PASS	PASS	PASS	PASS
+Overrepresented sequences	PASS	PASS	PASS	PASS
+Adapter Content	WARN	WARN	PASS	PASS

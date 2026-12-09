@@ -1,0 +1,47 @@
+{
+  "generated_utc": "2026-12-09 01:56 UTC",
+  "sample": "SRR2584863",
+  "filters": {
+    "min_qual": 30,
+    "min_dp": 10
+  },
+  "trimming": {
+    "pairs_before": 400000,
+    "pairs_after": 331331,
+    "q30_before_pct": 81.65,
+    "q30_after_pct": 94.35,
+    "mean_len_before": 150,
+    "mean_len_after": 139
+  },
+  "alignment": {
+    "total_records": 666426,
+    "mapped_pct": 100.0,
+    "properly_paired_pct": 98.15,
+    "duplicate_pct": 0.27
+  },
+  "coverage": {
+    "genome_length": 4629812,
+    "mean_depth": 18.99,
+    "breadth_ge_1x_pct": 99.85,
+    "mean_mapq": 58.6,
+    "frac_ge_10x_pct": 94.22
+  },
+  "variants": {
+    "raw_total": 28,
+    "filtered_total": 25,
+    "filtered_snp": 20,
+    "filtered_indel": 5,
+    "filtered_mnp": 0,
+    "filtered_tstv": 0.33
+  },
+  "software_versions": {
+    "fastqc": "0.13.0",
+    "fastp": "1.4.0",
+    "bwa": "0.7.19-r1273",
+    "samtools": "1.25",
+    "bcftools": "1.25",
+    "python": "3.15.2",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2"
+  }
+}

@@ -1,0 +1,4 @@
+parameter	value
+sample	SRR2584863
+min_qual	30
+min_dp	10

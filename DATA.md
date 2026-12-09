@@ -12,7 +12,18 @@ Educational analysis of public data. No new sequencing was performed.
 Filled automatically from `data/metadata/manifest.tsv`, written by `scripts/download_data.sh` (ENA Portal API metadata, MD5-verified downloads).
 
 <!-- DATA:START -->
-_Run `scripts/download_data.sh` and then `scripts/analyze_vcf.py` to populate this table._
+| Item | Value |
+|---|---|
+| Organism (ENA) | *n/a* |
+| Run accession | [SRR2584863](https://www.ebi.ac.uk/ena/browser/view/SRR2584863) |
+| Instrument / layout | n/a / n/a |
+| Read pairs in the full run | n/a |
+| Read pairs used | 400,000, random sample with seqtk, seed 42 |
+| FASTQ MD5 (R1 / R2) | `n/a` / `n/a` |
+| Reference | NC_012967.1 Escherichia coli B str. REL606, complete sequence |
+| Reference length | 4,629,812 bp |
+| Reference MD5 | `c3c140bd136b729161459b8303200523` |
+| Downloaded (UTC) | 2026-12-09 |
 <!-- DATA:END -->
 
 ## What to expect, and why

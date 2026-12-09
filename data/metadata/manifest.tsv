@@ -1,0 +1,20 @@
+key	value
+run_accession	SRR2584863
+scientific_name	
+instrument_model	
+library_layout	
+run_read_pairs	
+run_bases	
+fastq_1_url	ftp.sra.ebi.ac.uk/vol1/fastq/SRR258/003/SRR2584863/SRR2584863_1.fastq.gz
+fastq_1_md5	
+fastq_2_url	ftp.sra.ebi.ac.uk/vol1/fastq/SRR258/003/SRR2584863/SRR2584863_2.fastq.gz
+fastq_2_md5	
+subsample_pairs	400000
+subsample_seed	42
+pairs_used	400000
+reference_accession	NC_012967.1
+reference_header	NC_012967.1 Escherichia coli B str. REL606, complete sequence
+reference_length	4629812
+reference_md5	c3c140bd136b729161459b8303200523
+reference_source	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012967.1&rettype=fasta&retmode=text
+download_date_utc	2026-12-09
