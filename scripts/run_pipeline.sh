@@ -42,7 +42,7 @@ START=$(date +%s)
 # --- 0. Software versions (provenance) ----------------------------------------
 {
   printf 'tool\tversion\n'
-  printf 'fastqc\t%s\n'   "$(fastqc --version 2>&1 | awk '{print $2}' | sed 's/^v//')"
+  printf 'fastqc\t%s\n'   "$(fastqc --version 2>&1 | grep -oE '[0-9]+\.[0-9]+\.[0-9]+' | head -1)"
   printf 'fastp\t%s\n'    "$(fastp --version 2>&1 | awk '{print $2}')"
   printf 'bwa\t%s\n'      "$( (bwa 2>&1 || true) | awk '/^Version/{print $2}')"
   printf 'samtools\t%s\n' "$(samtools --version | awk 'NR==1{print $2}')"
