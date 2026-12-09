@@ -51,7 +51,7 @@ START=$(date +%s)
 
 # --- 1. Raw read QC -----------------------------------------------------------
 log "1/8  FastQC — raw reads"
-fastqc -q -t "$THREADS" -o "$OUT/qc/raw" "$R1" "$R2"
+fastqc -q -t "$THREADS" --outdir "$OUT/qc/raw" "$R1" "$R2"
 
 # --- 2. Adapter + quality trimming ---------------------------------------------
 # Auto-detect PE adapters; sliding-window 3' trim (4 bp window, mean Q<20);
@@ -68,7 +68,7 @@ fastp -i "$R1" -I "$R2" -o "$TR1" -O "$TR2" \
 
 # --- 3. Trimmed read QC -------------------------------------------------------
 log "3/8  FastQC — trimmed reads"
-fastqc -q -t "$THREADS" -o "$OUT/qc/trimmed" "$TR1" "$TR2"
+fastqc -q -t "$THREADS" --outdir "$OUT/qc/trimmed" "$TR1" "$TR2"
 
 # --- 4. Reference indexing (skipped if already indexed) ------------------------
 log "4/8  Indexing reference"
